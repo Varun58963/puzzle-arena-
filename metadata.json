@@ -1,0 +1,6 @@
+{
+  "name": "Puzzle Arena",
+  "description": "Real-time college IT competition jigsaw puzzle arena with organizer controls, live timer, and mobile-first gameplay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
